@@ -27,12 +27,9 @@ Daarboven heb ik stickies geplakt met welke tools, conventies en technieken ik d
 Mijn tijdlijn is ook gelijk praatplaat. Ik heb hier voor de titel "Way To Go" gekozen. Deze titel heeft twee betekenissen, een daarvan is dat ik denk dat de weg die ik ga afleggen de 'way to go' is. Ik denk dat ik op deze manier dit jaar ga halen en uiteindelijk mijn plekje vind in het bedrijfsleven.  
 
 
-<img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/6ee362e0-a68c-47dc-8034-5788b5f70c29" width="600">
-
-
-
 De andere betekenis is goed onderweg ben, maar er nog veel te doen is - 'Way To Go' - dit jaar om bij de gewenste situatie te komen.
 Ik heb geschreven ik een fictioneel bedrijf heb, maar ik weet verder niet of echt is wat ik wil.
 
 
+<img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/6ee362e0-a68c-47dc-8034-5788b5f70c29" width="600">
 
