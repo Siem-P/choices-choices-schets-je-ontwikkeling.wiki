@@ -13,14 +13,13 @@ Hierna heb ik mijzelf geschetst hoe ik dacht er over een jaar bij te zitten/staa
 <img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/20010ea6-fbcd-4996-917c-9fab5f54dd77" width="500">
 
 
-
-
 ## Tijdlijn met stickies
 
 Met deze twee beelden heb ik een tijdlijn gevisualiseerd waarin in lekker over de weg rijd met mijn motor. Hier ben ik onderweg naar de mijlpalen en laat ik zien welke weg ik af leg.
  
 Daarboven heb ik stickies geplakt met welke tools, conventies en technieken ik daarvoor zal gaan gebruiken. Onder heb ik beschreven welke softskills ik nodig heb om de doelen te behalen.
 
+Ik wil mijzelf nog ontwikkelen met "Samenwerken", "creativiteit" en "Plannen". Hier wil ik komende sprints meer aandacht aan besteden. Mijn doel is om voor dat ik op stage ga, eisen voor mijzelf stel om hier aan te gaan voldoen.
 
 <img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/7bd6510d-1121-476c-9397-3b246c848bf6" width="500"> 
 
@@ -31,6 +30,7 @@ Mijn tijdlijn is ook gelijk praatplaat. Ik heb hier voor de titel "Way To Go" ge
 
 De andere betekenis is goed onderweg ben, maar er nog veel te doen is - 'Way To Go' - dit jaar om bij de gewenste situatie te komen.
 Ik heb geschreven ik een fictioneel bedrijf heb, maar ik weet verder niet of echt is wat ik wil.
+
 
 
 <img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/6ee362e0-a68c-47dc-8034-5788b5f70c29" width="600">
