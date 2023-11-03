@@ -13,6 +13,8 @@ Hierna heb ik mijzelf geschetst hoe ik dacht er over een jaar bij te zitten/staa
 <img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/20010ea6-fbcd-4996-917c-9fab5f54dd77" width="500">
 
 
+
+
 ## Tijdlijn met stickies
 
 Met deze twee beelden heb ik een tijdlijn gevisualiseerd waarin in lekker over de weg rijd met mijn motor. Hier ben ik onderweg naar de mijlpalen en laat ik zien welke weg ik af leg.
@@ -33,3 +35,9 @@ Ik heb geschreven ik een fictioneel bedrijf heb, maar ik weet verder niet of ech
 
 <img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/6ee362e0-a68c-47dc-8034-5788b5f70c29" width="600">
 
+
+## Test schetsjes
+
+<img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/f074846b-0021-447e-a9ed-dbd6d749833b" width="400">
+
+<img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/08a440a8-1037-4b58-bfdc-ec391e54586b" width="400">
