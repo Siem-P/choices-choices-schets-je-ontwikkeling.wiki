@@ -2,20 +2,34 @@
 
 Aan het begin van de opdracht heb ik een spinnenweb gemaakt dat mijn voortgang in kaart bracht. Hier heb ik gekeken waar ik stond met mijn gedragscriteria en of ik daar al een beetje goede bewijslast voor had verzameld. Deze heb ik gevisualiseerd met wat mooie kleurtjes.
 
-**Spinnenweb**
+## Spinnenweb van mijn voortgang
 
-Hierna heb ik mijzelf geschets hoe ik dacht er over een jaar bij te zitten/staan.
+<img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/12694ab4-ea8f-4d73-be71-e877173eaf54" width="500"> 
 
-**Schets van mijzelf**
+## Tekening "ik over een jaar"
+Hierna heb ik mijzelf geschetst hoe ik dacht er over een jaar bij te zitten/staan.
+
+
+<img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/20010ea6-fbcd-4996-917c-9fab5f54dd77" width="500">
+
+
+## Tijdlijn met stickies
 
 Met deze twee beelden heb ik een tijdlijn gevisualiseerd waarin in lekker over de weg rijd met mijn motor. Hier ben ik onderweg naar de mijlpalen en laat ik zien welke weg ik af leg.
  
 Daarboven heb ik stickies geplakt met welke tools, conventies en technieken ik daarvoor zal gaan gebruiken. Onder heb ik beschreven welke softskills ik nodig heb om de doelen te behalen.
 
 
-**De tijdlijn**
+<img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/7bd6510d-1121-476c-9397-3b246c848bf6" width="500"> 
 
-Mijn tijdlijn is ook gelijk praatplaat. Ik heb hier voor de titel "Way To Go" gekozen. Deze titel heeft twee betekenissen, een daarvan is dat ik denk dat de weg die ik ga afleggen de 'way to go' is. Ik denk dat ik op deze manier dit jaar ga halen en uiteindelijk mijn plekje vind in het bedrijfsleven. 
+
+## Praatplaat
+Mijn tijdlijn is ook gelijk praatplaat. Ik heb hier voor de titel "Way To Go" gekozen. Deze titel heeft twee betekenissen, een daarvan is dat ik denk dat de weg die ik ga afleggen de 'way to go' is. Ik denk dat ik op deze manier dit jaar ga halen en uiteindelijk mijn plekje vind in het bedrijfsleven.  
+
+
+<img src="https://github.com/Siem-P/choices-choices-schets-je-ontwikkeling/assets/64197688/6ee362e0-a68c-47dc-8034-5788b5f70c29" width="600">
+
+
 
 De andere betekenis is goed onderweg ben, maar er nog veel te doen is - 'Way To Go' - dit jaar om bij de gewenste situatie te komen.
 Ik heb geschreven ik een fictioneel bedrijf heb, maar ik weet verder niet of echt is wat ik wil.
